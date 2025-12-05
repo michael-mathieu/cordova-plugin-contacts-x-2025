@@ -1,0 +1,45 @@
+{
+  "name": "cordova-plugin-contacts-x-2025",
+  "version": "1.0.0",
+  "description": "Cordova Plugins for managing contacts",
+  "cordova": {
+    "id": "cordova-plugin-contacts-x-2025",
+    "platforms": [
+      "android",
+      "ios"
+    ]
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/michael-mathieu/cordova-plugin-contacts-x-2025.git"
+  },
+  "keywords": [
+    "ecosystem:cordova",
+    "cordova-android",
+    "cordova-ios",
+    "contacts",
+    "contacts-x",
+    "contactsx"
+  ],
+  "author": "EinfachHans updated by Michaël Mathieu",
+  "license": "MIT",
+  "main": "./src/typescript/index.js",
+  "types": "./src/typescript/index.d.ts",
+  "bugs": {
+    "url": "https://github.com/michael-mathieu/cordova-plugin-contacts-x-2025/issues"
+  },
+  "scripts": {
+    "doctoc": "doctoc readme.md --github --title '**Table of Content**' --maxlevel 2"
+  },
+  "homepage": "https://github.com/michael-mathieu/cordova-plugin-contacts-x-2025#readme",
+  "devDependencies": {
+    "@commitlint/config-conventional": "13.2.0",
+    "@saithodev/semantic-release-backmerge": "1.5.3",
+    "@semantic-release/changelog": "6.0.0",
+    "@semantic-release/exec": "6.0.1",
+    "@semantic-release/git": "10.0.0",
+    "@semantic-release/npm": "8.0.0",
+    "semantic-release": "19.0.2",
+    "doctoc": "2.0.1"
+  }
+}
